@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+    <title>Cartagena Viva — Turismo Justo & Seguro</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- QRCode.js & Chart.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Supabase JS SDK (Backend & PostgreSQL CRUD) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        navy: { 950: '#021631', 900: '#04244C', 800: '#0A356B', 700: '#12498C' },
+                        caribe: { 50: '#ECFEFF', 100: '#CFFAFE', 400: '#22D3EE', 500: '#00D8F6', 600: '#00B4D8', 700: '#0096C7' },
+                        solar: { 400: '#FFD000', 500: '#FFB703', 600: '#FF8500' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F4F8FB; color: #04244C; }
+        .tab-content { display: none; animation: fadeIn 0.25s ease-out; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes waveMove {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(-14px); }
+            100% { transform: translateX(0); }
+        }
+        @keyframes gullFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+        .wave-anim-1 { animation: waveMove 6s ease-in-out infinite; }
+        .wave-anim-2 { animation: waveMove 8s ease-in-out infinite reverse; }
+        .gull-anim { animation: gullFloat 4s ease-in-out infinite; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <div id="app"></div>
+    <script>window.__uiChunks = [];</script>
+    <script src="js/ui-1.js"></script>
+    <script src="js/ui-2.js"></script>
+    <script src="js/ui-3.js"></script>
+    <script src="js/ui-4.js"></script>
+    <script src="js/ui-5.js"></script>
+    <script>document.getElementById('app').outerHTML = window.__uiChunks.join(''); delete window.__uiChunks;</script>
+    <script>
+        const SUPABASE_URL = "https://hmjfsmqyvypzjytowcfs.supabase.co";
+        const SUPABASE_ANON_KEY = "sb_publishable_Fql7MiAr1C2zq678Jzku1A_d96StCdb";
+        const isSupabaseConfigured = SUPABASE_URL.startsWith("https://") && SUPABASE_ANON_KEY.length > 20;
+        const db = isSupabaseConfigured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+    </script>
+    <script src="js/i18n-es.js"></script>
+    <script src="js/i18n-en.js"></script>
+    <script src="js/i18n-fr.js"></script>
+    <script src="js/i18n-pt.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app-db.js"></script>
+    <script src="js/app-ui.js"></script>
+    <script src="js/app-catalog.js"></script>
+    <script src="js/app-booking.js"></script>
+    <script src="js/app-ally.js"></script>
+    <script src="js/app-creators.js"></script>
+</body>
+</html>

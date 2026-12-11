@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/aliado/:path*", "destination": "/index.html" },
+    { "source": "/voucher/:path*", "destination": "/index.html" },
+    { "source": "/qr/:path*", "destination": "/index.html" }
+  ]
+}
