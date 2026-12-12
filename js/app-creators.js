@@ -253,8 +253,12 @@
         window.onload = async function () {
             renderPublicCatalog();
             renderQrCheckpoints();
+            renderLocalZoneDiscoveries();
+            renderTop7Recommenders();
             await syncFromSupabase();
             renderPublicCatalog();
             renderQrCheckpoints();
+            renderLocalZoneDiscoveries();
+            renderTop7Recommenders();
             handleQrDeepLink();
         };

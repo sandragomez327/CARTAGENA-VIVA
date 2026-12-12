@@ -62,7 +62,19 @@
                 colorLight: "#ffffff"
             });
 
+            renderPostPurchaseLocalOffer(code);
             showToast("Reserva confirmada con tarifa protegida: " + code);
+        }
+
+        function renderPostPurchaseLocalOffer(code) {
+            const box = document.getElementById('postPurchaseLocalOffer');
+            if (!box || typeof postPurchaseLocalOffers === 'undefined' || !postPurchaseLocalOffers.length) return;
+            const offer = postPurchaseLocalOffers[Math.floor(Math.random() * postPurchaseLocalOffers.length)];
+            const cappedDiscount = Math.min(15, Number(offer.discount) || 15);
+            document.getElementById('postOfferBadge').textContent = `${cappedDiscount}% OFF`;
+            document.getElementById('postOfferText').textContent = `Visita ${offer.place} (${offer.barrio}) y obtén ${cappedDiscount}% de descuento en ${offer.item}.`;
+            document.getElementById('postOfferCode').textContent = `Código: LOCAL-${code}`;
+            box.classList.remove('hidden');
         }
 
         function openVoucherVerification(code) {
@@ -86,6 +98,7 @@
                 colorLight: "#ffffff"
             });
             openModal('bookingModal');
+            renderPostPurchaseLocalOffer(booking.code);
             showToast("Comprobante QR verificado: " + booking.code);
         }
 

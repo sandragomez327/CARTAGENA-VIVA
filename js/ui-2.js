@@ -48,17 +48,35 @@ Compara planes en <strong>Agencias de Turismo</strong> y <strong>Gastrobares</st
 </select>
 </div>
 </div>
-<!-- Discreet Partner Ad Banner -->
-<div class="bg-gradient-to-r from-caribe-50 to-amber-50 border border-caribe-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-<div class="flex items-center gap-3">
-<span id="adBadge" class="bg-navy-900 text-caribe-400 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-lg tracking-wider shrink-0">Aliado Destacado</span>
-<p id="adText" class="text-xs sm:text-sm text-navy-900 font-medium">
-<strong>Ruta Cultural Yo Amo Bazurto:</strong> Conoce la esencia gastronómica de Cartagena con guías locales certificados y precio fijo garantizado.
-</p>
+<!-- Non-Tourist Zones Discovery Space (Torices, Manga, Marbella - Max 20% OFF) -->
+<div class="bg-gradient-to-r from-caribe-50 via-white to-amber-50 border border-caribe-200 rounded-3xl p-5 shadow-sm space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex items-center gap-2.5">
+<span class="bg-navy-900 text-caribe-400 text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-lg tracking-wider shrink-0">Descubre Cartagena Local</span>
+<h2 class="text-base sm:text-lg font-extrabold text-navy-900">Zonas no tan turísticas: Torices, Manga y Marbella</h2>
 </div>
-<button id="adBtn" onclick="openBookingModal('m3', 's301')" class="bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-4 py-2 rounded-xl shrink-0 transition">
-Reservar con Tarifa Fija
+<span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full shrink-0">
+<i class="fa-solid fa-tag"></i> Hasta 20% OFF en comidas y bebidas
+</span>
+</div>
+<div id="localZonesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+</div>
+</div>
+<!-- Top 7 Tourist Spots Recommending Non-Tourist Zones (Top 3 + Ver más 4) -->
+<div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border border-slate-200 space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<span class="text-[11px] font-extrabold uppercase tracking-wider text-caribe-600">Turismo Conectado</span>
+<h2 class="text-lg sm:text-xl font-extrabold text-navy-900">Top 7 locales turísticos que más recomiendan zonas no turísticas</h2>
+</div>
+<button id="btnToggleTop7" onclick="toggleTop7More()" class="bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-4 py-2 rounded-xl transition shrink-0">
+Ver más (4)
 </button>
+</div>
+<div id="top7RecommendersGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+</div>
+<div id="top7MoreGrid" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2 border-t border-slate-100">
+</div>
 </div>
 <!-- Catalog Grid -->
 <div id="catalogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -98,8 +116,8 @@ Simula el escaneo de cualquiera de nuestros puntos QR instalados en Cartagena pa
 Administra tus precios fijos en COP, descarga tu cartel QR oficial y visualiza únicamente las métricas de tu negocio.
 </p>
 </div>
-<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-<select id="merchantSwitcher" onchange="switchActiveMerchant(this.value)" class="bg-navy-800 border border-navy-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl focus:outline-none focus:border-caribe-500">
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 min-w-0 w-full lg:w-auto">
+<select id="merchantSwitcher" onchange="switchActiveMerchant(this.value)" class="w-full sm:w-auto sm:max-w-[260px] truncate bg-navy-800 border border-navy-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl focus:outline-none focus:border-caribe-500">
 </select>
 <button onclick="openNewMerchantModal()" class="bg-solar-500 hover:bg-solar-400 text-navy-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow transition flex items-center justify-center gap-1.5 shrink-0">
 <i class="fa-solid fa-plus"></i>

@@ -162,6 +162,28 @@
             { target: "Cócteles de Camarones — La Glorieta", barrio: "Centro Histórico", pqrsType: "Felicitación", price: 5, security: 4, clean: 5, structure: 4, comment: "Camarones frescos, buena porción y precio justo sin cobros sorpresa.", date: "Ayer" }
         ];
 
+        const localZoneDiscoveries = [
+            { id: "lz1", name: "Arepas Station", barrio: "Torices", discount: 20, offer: "20% OFF en arepas rellenas y jugos naturales", merchantId: "m7" },
+            { id: "lz2", name: "Muelle Sabores de Manga", barrio: "Manga", discount: 18, offer: "18% OFF en cazuela de mariscos y limonadas", merchantId: null },
+            { id: "lz3", name: "Brisa Marbella Gastro", barrio: "Marbella", discount: 15, offer: "15% OFF en pescados fritos y bebidas frías", merchantId: null }
+        ];
+
+        const top7TouristRecommenders = [
+            { rank: 1, name: "Los Carpinteros", barrio: "Getsemaní", recs: 148, targetZone: "Torices y Manga" },
+            { rank: 2, name: "Tu Candela", barrio: "Centro Histórico", recs: 132, targetZone: "Manga y Marbella" },
+            { rank: 3, name: "Yo Amo Bazurto", barrio: "Crespo y Bazurto", recs: 119, targetZone: "Torices y Paseo Bolívar" },
+            { rank: 4, name: "Portal de los Dulces", barrio: "Centro Histórico", recs: 96, targetZone: "Manga" },
+            { rank: 5, name: "Y Q Mass Gastrobar", barrio: "Getsemaní", recs: 84, targetZone: "Torices" },
+            { rank: 6, name: "Cócteles de Camarones — La Glorieta", barrio: "Centro Histórico", recs: 73, targetZone: "Marbella" },
+            { rank: 7, name: "Chorizos Robinson", barrio: "Paseo Bolívar", recs: 65, targetZone: "Torices y Manga" }
+        ];
+
+        const postPurchaseLocalOffers = [
+            { place: "Arepas Station", barrio: "Torices", discount: 15, item: "comidas y bebidas tradicionales" },
+            { place: "Muelle Sabores de Manga", barrio: "Manga", discount: 12, item: "platos típicos y bebidas" },
+            { place: "Brisa Marbella Gastro", barrio: "Marbella", discount: 15, item: "comidas de mar y bebidas" }
+        ];
+
         // Load or Initialize Persistent State
         let state = JSON.parse(localStorage.getItem('cartagenaVivaPlacesV3')) || {
             merchants: defaultMerchants,

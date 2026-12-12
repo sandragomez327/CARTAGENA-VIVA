@@ -98,6 +98,14 @@ Confirmar y Generar Comprobante QR
 <p id="voucherDetailsText" class="text-xs text-slate-600 mt-1"></p>
 </div>
 <p id="voucherHelpText" class="text-[11px] text-slate-500">Presenta este código al llegar al comercio o agencia para respetar el precio exacto sin sobrecostos.</p>
+<div id="postPurchaseLocalOffer" class="hidden bg-gradient-to-r from-emerald-50 to-caribe-50 border border-emerald-200 rounded-2xl p-3 text-left space-y-1">
+<div class="flex items-center justify-between gap-2">
+<span class="text-[10px] font-extrabold uppercase text-emerald-700 tracking-wider">Beneficio por tu compra turística</span>
+<span id="postOfferBadge" class="bg-emerald-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full">15% OFF</span>
+</div>
+<p id="postOfferText" class="text-xs font-bold text-navy-900"></p>
+<p id="postOfferCode" class="text-[11px] font-mono font-bold text-caribe-700"></p>
+</div>
 <button id="btnVoucherDone" onclick="closeModal('bookingModal')" class="w-full bg-navy-900 text-white font-bold py-2.5 rounded-xl text-sm">Listo</button>
 </div>
 </div>
