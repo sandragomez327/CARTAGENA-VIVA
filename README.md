@@ -189,7 +189,7 @@ Se propone implementar un piloto de tres meses en:
 - Crespo.
 - Marbella.
 
-**Meta de vinculación:** [NÚMERO DE NEGOCIOS].
+**Meta de vinculación:**número de negocios por definir durante la estructuración del piloto.
 
 ### Objetivo
 
@@ -338,4 +338,4 @@ cartagena-viva/
 -  **Contacto:** 3186293127
 - **Ubicación:** Cartagena de Indias, Bolívar, Colombia
 
-- Pagina Web:** https://cartagena-viva.vercel.app/
+- **Pagina Web:** https://cartagena-viva.vercel.app/
