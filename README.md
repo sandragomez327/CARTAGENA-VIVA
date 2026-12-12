@@ -1,109 +1,341 @@
 # Cartagena Viva
 
-**Cartagena Viva** es una propuesta de página web que conecta a turistas con proveedores de servicios y pequeños empresarios de Cartagena de Indias. Su objetivo es facilitar el descubrimiento de productos y experiencias locales, mostrar sus precios con claridad y apoyar a los proveedores en su crecimiento y formalización.
+# CARTAGENA VIVA
+### DESCUBRE LO AUTÉNTICO. APOYA LO LOCAL.
 
-> **Estado del proyecto:** propuesta en desarrollo y validación. Las funciones, proveedores, precios, alianzas y procesos descritos deberán confirmarse antes de presentarse como disponibles.
+**Un clic puede conectarte con toda una ciudad de experiencias.**
 
-## ¿Cómo funcionará?
+---
 
-Cada proveedor participante tendrá un código QR propio. Al escanearlo, el turista accederá a una página web con información del proveedor y un catálogo de sus productos o servicios, junto con sus respectivos valores en pesos colombianos (COP).
+## 1. ¿Qué es CARTAGENA VIVA?
 
-El flujo propuesto es:
+CARTAGENA VIVA es un ecosistema digital de articulación turística y comercial que conecta turistas, establecimientos, prestadores de servicios, emprendimientos locales, experiencias culturales y sitios históricos de Cartagena de Indias.
 
-1. El turista escanea el código QR del proveedor.
-2. Se abre su perfil o catálogo en Cartagena Viva.
-3. El turista consulta los productos o servicios, precios y condiciones.
-4. Si desea continuar, contacta al proveedor o realiza una solicitud de reserva según las funciones disponibles en la versión implementada.
+Su propósito es transformar la manera en que los visitantes descubren, eligen y disfrutan la ciudad, facilitando el acceso a información organizada, experiencias auténticas y beneficios comerciales que incentiven el recorrido por diferentes sectores del territorio.
 
-Los precios, la disponibilidad y las condiciones serán proporcionados y confirmados por cada proveedor. La forma de registrar una venta realizada después de escanear el QR deberá definirse y probarse durante el piloto.
+A través de una plataforma digital, códigos QR y una red de establecimientos aliados, cada negocio se convierte en una puerta de entrada para descubrir otros lugares y experiencias de Cartagena.
 
-## El problema
+CARTAGENA VIVA busca conectar lo que hoy está disperso, ampliar las oportunidades de los negocios locales y contribuir a una distribución más amplia de los beneficios económicos del turismo.
 
-A los visitantes puede resultarles difícil encontrar información clara y comparar precios de servicios y productos locales. Al mismo tiempo, muchos pequeños empresarios y prestadores de servicios pueden tener dificultades para mostrar su oferta en internet, llegar a nuevos clientes y fortalecer sus negocios.
+**No queremos que el turista solamente visite Cartagena. Queremos que la descubra, la recorra y contribuya a mantener viva su economía local.**
 
-## La propuesta de valor
+## 2. El problema
 
-Cartagena Viva busca:
+Cartagena cuenta con una amplia oferta turística, histórica, cultural, gastronómica y comercial. Sin embargo, existen desafíos que limitan el aprovechamiento de ese potencial:
 
-- Mejorar la experiencia de los turistas mediante el acceso sencillo a catálogos y precios claros.
-- Dar visibilidad digital a pequeños empresarios y proveedores locales.
-- Ayudar a los visitantes a conocer la oferta antes de decidir o contactar al proveedor.
-- Crear un espacio de acompañamiento para apoyar a los participantes en su formalización y capacitación.
+- Concentración del gasto turístico en determinadas zonas y establecimientos.
+- Desarticulación entre negocios y prestadores de servicios.
+- Información turística dispersa y de difícil acceso.
+- Dificultad para descubrir experiencias diferentes a los circuitos tradicionales.
+- Baja visibilidad de pequeños negocios y emprendimientos.
+- Falta de mecanismos de conexión comercial entre establecimientos.
+- Riesgo de que nuevos desarrollos turísticos no integren suficientemente a las comunidades y negocios cercanos.
 
-La plataforma no reemplaza la comunicación directa entre el turista y el proveedor. La información sobre cada oferta debe mantenerse actualizada y ser confirmada por quien la ofrece.
+El desafío no consiste únicamente en atraer visitantes, sino en lograr que sus recorridos y decisiones de consumo generen oportunidades para más actores de la ciudad.
 
-## Acompañamiento a pequeños empresarios
+## 3. Nuestra solución
 
-Además de funcionar como vitrina digital, Cartagena Viva propone ofrecer un espacio de orientación y capacitación para los proveedores participantes. Los temas podrían incluir:
+CARTAGENA VIVA propone una plataforma digital que integra tres componentes:
 
-- Uso de herramientas digitales y códigos QR.
-- Presentación de productos, servicios y precios.
-- Atención al cliente y comunicación con visitantes.
-- Promoción digital de sus negocios.
-- Orientación sobre pasos y recursos relacionados con la formalización.
+### DESCUBRE
 
-El contenido y el alcance de estas actividades se definirán junto con los proveedores y posibles aliados. La participación en la plataforma no significa por sí sola que un negocio haya sido formalizado o certificado.
+Un espacio digital para explorar:
 
-## Modelo de ingresos
+- Sitios históricos y patrimoniales.
+- Restaurantes y gastronomía local.
+- Hoteles y alojamientos.
+- Bares y experiencias nocturnas.
+- Artesanos y emprendimientos.
+- Guías y operadores turísticos.
+- Playas y experiencias naturales.
+- Lugares emblemáticos y rincones menos conocidos.
 
-Como propuesta inicial, Cartagena Viva cobraría una comisión del **5 % por cada venta o reserva concretada y atribuible a la plataforma**.
+### CONECTA
 
-La comisión, la forma de calcularla y quién la paga deberán explicarse claramente a los proveedores y validarse durante el piloto. Si la página solo muestra el catálogo y dirige al turista a contactar directamente al proveedor, será necesario acordar cómo se registrarán las ventas para determinar cuándo corresponde aplicar la comisión.
+Cada establecimiento aliado dispone de un código QR que permite al visitante ingresar a la plataforma y descubrir otros negocios y experiencias.
 
-## Enfoque inicial en Cartagena
+Cada visita puede convertirse en una oportunidad para conocer un nuevo lugar.
 
-La validación podría comenzar en zonas de Cartagena como:
+### BENEFICIA
 
-- Getsemaní
-- Centro Histórico
-- La Boquilla
-- Tierra Bomba
+Los establecimientos participantes pueden ofrecer descuentos, promociones y beneficios comerciales para atraer visitantes provenientes de otros negocios de la red.
 
-Estas zonas son áreas propuestas para explorar con proveedores y organizaciones locales. La participación de cada negocio y la disponibilidad de sus productos o servicios deberán confirmarse antes del lanzamiento.
+Cada establecimiento define y financia sus propios beneficios.
 
-## Piloto propuesto
+CARTAGENA VIVA facilita la conexión, promoción y trazabilidad de las oportunidades comerciales.
 
-Una primera etapa de validación podría incluir:
+## 4. ¿Cómo funciona?
 
-1. Conversar con pequeños empresarios y prestadores de servicios.
-2. Seleccionar una zona y un grupo inicial de participantes.
-3. Recopilar y confirmar la información de cada proveedor, su catálogo y sus precios.
-4. Crear una página o perfil web para cada proveedor participante.
-5. Probar los códigos QR con turistas y proveedores.
-6. Evaluar la facilidad de uso, la claridad de los precios y el funcionamiento del contacto o las reservas.
-7. Revisar si la comisión propuesta del 5 % es viable y cómo registrar las ventas.
-8. Recoger comentarios y ajustar la propuesta antes de ampliarla.
+### Un solo caso: del primer negocio a una nueva experiencia.
 
-Las fechas, el número de proveedores y las alianzas se definirán después de conversar con las personas interesadas.
+Imaginemos un turista que llega a Getsemaní.
 
-## Público objetivo
+1. Entra a un establecimiento aliado de CARTAGENA VIVA.
+2. Encuentra un código QR en su mesa.
+3. Escanea el código con su celular.
+4. Ingresa a la plataforma y descubre otras experiencias disponibles.
+5. Decide que quiere disfrutar de la rumba nocturna de Cartagena.
+6. Encuentra un establecimiento aliado, como Tu Candela.
+7. Consulta el beneficio disponible para una bebida, entrada u otro servicio.
+8. Visita el establecimiento y presenta su beneficio.
+9. El negocio receptor aplica el descuento y registra la redención.
 
-- **Turistas y visitantes:** personas interesadas en conocer productos y servicios locales con información y precios visibles.
-- **Proveedores y pequeños empresarios:** guías, cocineras, artesanos y otros prestadores que deseen presentar su oferta mediante una página web y un código QR.
+El turista descubre una nueva experiencia, el segundo establecimiento recibe un cliente y el primero contribuye a conectar la oferta turística de la ciudad.
 
-## Estructura inicial del repositorio
+**Una visita conecta con otra. Un negocio recomienda a otro. La ciudad se convierte en una red de experiencias.**
+
+## 5. Propuesta de valor
+
+### Para los turistas
+- Descubrir lugares auténticos.
+- Encontrar experiencias diferentes.
+- Consultar información organizada.
+- Acceder a beneficios comerciales.
+- Conocer sectores menos tradicionales.
+- Ampliar sus recorridos por Cartagena.
+
+### Para pequeños negocios
+- Mayor visibilidad digital.
+- Acceso a nuevos clientes.
+- Recomendaciones comerciales.
+- Integración con establecimientos de mayor alcance.
+- Nuevas oportunidades de ventas.
+
+### Para hoteles y grandes establecimientos
+- Ampliación de su red de aliados.
+- Mayor oferta de recomendaciones para visitantes.
+- Conexión con experiencias locales.
+- Valor agregado para sus clientes.
+- Participación en un ecosistema turístico de ciudad.
+
+### Para comunidades y territorios
+- Visibilidad de sus atractivos.
+- Promoción de emprendimientos locales.
+- Integración con circuitos turísticos.
+- Oportunidades de participación económica.
+- Reconocimiento de la identidad cultural.
+
+## 6. Modelo de funcionamiento comercial
+
+CARTAGENA VIVA opera como una red de articulación y promoción comercial entre establecimientos independientes.
+
+Cada negocio participante puede:
+
+- Afiliarse a la plataforma.
+- Crear su perfil comercial.
+- Registrar sus servicios y experiencias.
+- Publicar beneficios y promociones.
+- Recibir visitantes provenientes de otros aliados.
+- Medir las redenciones de sus beneficios.
+
+### Sistema de descuentos
+
+El establecimiento receptor es quien define y asume el descuento ofrecido al visitante.
+
+La plataforma facilita la promoción y el registro de la operación.
+
+Cada beneficio debe contar con condiciones previamente establecidas: porcentaje, productos incluidos, vigencia, disponibilidad y restricciones.
+
+## 7. Modelo de negocio
+
+El modelo de ingresos se desarrollará mediante la validación de diferentes alternativas:
+
+- Afiliaciones comerciales.
+- Planes de visibilidad y posicionamiento.
+- Servicios de promoción.
+- Alianzas empresariales e institucionales.
+- Servicios de información y analítica agregada.
+
+La sostenibilidad financiera dependerá de validar la disposición de pago de los establecimientos, los costos tecnológicos y operativos y el valor comercial generado por la plataforma.
+
+## 8. Innovación y diferenciación
+
+La innovación de CARTAGENA VIVA está en convertir los establecimientos turísticos y comerciales en puntos de conexión entre experiencias.
+
+Integra:
+
+- Directorio turístico digital.
+- Sistema de códigos QR.
+- Red de recomendaciones comerciales.
+- Beneficios cruzados.
+- Información de establecimientos.
+- Herramientas de validación de promociones.
+- Seguimiento de interacciones.
+- Analítica del comportamiento del ecosistema.
+
+No se trata solamente de encontrar dónde ir.
+
+Se trata de que cada lugar permita descubrir el siguiente.
+
+## 9. Público objetivo
+
+**Visitantes nacionales e internacionales:** personas interesadas en descubrir y disfrutar Cartagena.
+
+**Establecimientos comerciales:** restaurantes, hoteles, bares, cafeterías y negocios locales.
+
+**Prestadores turísticos:** guías, operadores, agencias y gestores de experiencias.
+
+**Emprendedores y artesanos:** negocios que ofrecen productos y experiencias vinculadas con la identidad local.
+
+**Instituciones y organizaciones:** entidades interesadas en fortalecer el turismo sostenible, la innovación y el desarrollo económico territorial.
+
+## 10. Proyecto piloto
+
+### Primera etapa: conexión territorial
+
+Se propone implementar un piloto de tres meses en:
+
+- La Boquilla.
+- Crespo.
+- Marbella.
+
+**Meta de vinculación:** [NÚMERO DE NEGOCIOS].
+
+### Objetivo
+
+Validar un modelo de conexión turística y comercial que permita a los visitantes descubrir nuevos establecimientos mediante códigos QR y beneficios cruzados.
+
+### Actividades
+
+1. Caracterización de establecimientos.
+2. Vinculación de negocios aliados.
+3. Registro de servicios y experiencias.
+4. Definición de beneficios comerciales.
+5. Instalación de códigos QR.
+6. Activación de la plataforma.
+7. Promoción entre establecimientos.
+8. Seguimiento de usuarios y redenciones.
+9. Evaluación de resultados.
+
+### Indicadores
+
+- Negocios vinculados.
+- Establecimientos activos.
+- Códigos QR instalados.
+- Usuarios registrados o visitantes de la plataforma.
+- Beneficios consultados.
+- Descuentos redimidos.
+- Nuevos clientes generados.
+- Ventas atribuibles a las recomendaciones.
+- Conexiones comerciales entre establecimientos.
+
+## 11. Tecnología
+
+La solución contempla una arquitectura digital escalable.
+
+### Componentes iniciales
+
+- Plataforma web adaptable a celulares.
+- Base de datos de establecimientos.
+- Directorio de experiencias.
+- Generador de códigos QR.
+- Módulo de beneficios y promociones.
+- Sistema de validación de cupones.
+- Panel administrativo.
+- Herramientas de medición.
+
+### Evolución tecnológica
+
+En futuras etapas se proyecta incorporar:
+
+- Inteligencia artificial para recomendaciones personalizadas.
+- Asistente turístico multilingüe.
+- Rutas según intereses del visitante.
+- Analítica avanzada.
+- Integración con otros servicios turísticos.
+
+Estas funcionalidades se implementarán progresivamente según la validación del modelo.
+
+## 12. Impacto esperado
+
+### Económico
+Ampliar las oportunidades comerciales de los negocios locales y promover nuevas conexiones de clientes.
+
+### Turístico
+Diversificar los recorridos, facilitar el descubrimiento de experiencias y conectar destinos tradicionales con otros menos conocidos.
+
+### Social y territorial
+Visibilizar emprendimientos, fortalecer la identidad cultural e incentivar la participación de comunidades.
+
+### Tecnológico
+Impulsar la digitalización de establecimientos y generar información útil para comprender el comportamiento turístico y comercial.
+
+## 13. Escalabilidad
+
+La primera fase busca validar el modelo en La Boquilla, Crespo y Marbella.
+
+Posteriormente, se proyecta ampliar la cobertura a otros sectores de Cartagena, incluyendo Getsemaní, Centro Histórico, Bocagrande y otros territorios con potencial turístico.
+
+La visión a largo plazo es desarrollar un ecosistema digital replicable en otros destinos turísticos de Colombia.
+
+## 14. Visión
+
+Convertir a CARTAGENA VIVA en un ecosistema digital de referencia para la conexión turística y comercial de Cartagena, facilitando que visitantes, negocios, comunidades y experiencias formen parte de una ciudad más integrada y participativa.
+
+## 15. Estado del proyecto
+
+Proyecto en fase de estructuración, validación del modelo de negocio y desarrollo de prototipo.
+
+### Próximos hitos
+
+- Validación del modelo comercial.
+- Estudio de mercado.
+- Identificación de aliados.
+- Diseño de prototipo.
+- Desarrollo tecnológico.
+- Implementación del piloto.
+- Medición de resultados.
+- Plan de expansión.
+
+## 16. Identidad de marca
+
+# CARTAGENA VIVA
+
+### DESCUBRE LO AUTÉNTICO. APOYA LO LOCAL.
+
+Una ciudad que tiene mucho más por mostrar.
+
+Una experiencia que conecta con otra.
+
+Una red que abre oportunidades para todos.
+
+**CARTAGENA VIVA: el turismo que conecta experiencias y acerca oportunidades.**
+
+---
+
+## Estructura del repositorio
 
 ```text
 cartagena-viva/
+│
 ├── README.md
-├── index.html
-├── css/
-├── js/
-└── assets/
+│
+├── docs/
+│   ├── problema-y-oportunidad.md
+│   ├── modelo-de-negocio.md
+│   ├── propuesta-de-valor.md
+│   ├── funcionamiento.md
+│   └── piloto.md
+│
+├── investigacion/
+│   ├── estudio-de-mercado.md
+│   └── fuentes-y-referencias.md
+│
+├── prototipo/
+│   ├── recorrido-del-turista.md
+│   └── sistema-qr.md
+│
+├── tecnologia/
+│   └── arquitectura.md
+│
+└── recursos/
+    └── identidad-visual/
 ```
 
-La estructura podrá ampliarse conforme se desarrolle el sitio. El `README.md` documenta la propuesta; la presencia de archivos en el repositorio no significa que todas las funciones descritas ya estén implementadas.
-
-## Tecnología propuesta
-
-Se plantea desarrollar una página web adaptable a celulares, donde los códigos QR dirijan al perfil o catálogo de cada proveedor. Las funciones de reservas, pagos en línea, administración de catálogos y seguimiento de ventas dependerán del desarrollo técnico y deberán probarse antes de anunciarse como disponibles.
-
-## Equipo y contacto
+-## Equipo y contacto
 
 - **Equipo:** Sebastian Orozco-Jose Manuel Miranda - Evelin Cortina- Sandra Gomez-Miguel Beleño
 -  **Contacto:** 3186293127
 - **Ubicación:** Cartagena de Indias, Bolívar, Colombia
 
-## Aviso
-
-Cartagena Viva se encuentra en etapa de propuesta y validación. Los proveedores, precios, productos, servicios, capacitaciones, alianzas y funciones mencionados no deben interpretarse como confirmados hasta que se hayan acordado e implementado con las personas participantes.
+- Pagina Web:** https://cartagena-viva.vercel.app/
